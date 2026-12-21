@@ -1,0 +1,307 @@
+# disassembled by irriflate from trials/12-yes.1.gz: gzip, 528 bytes
+# read-back: ok; 1004 bytes out
+irriflate 3
+container gzip
+gzip.id1 0x1f
+gzip.id2 0x8b
+gzip.cm 8
+gzip.flg 0x00
+gzip.mtime 0
+gzip.xfl 2
+gzip.os 3
+
+block dynamic
+  literal ".ie \\n(.g .ds Aq \\(aq\n.el"
+  match 8 16
+  literal "'\n.TH YES 1 \"2026-09-03\"\n.SH NAME\nyes \\- Repeate"
+  literal "dly display a line with STRING (or \\*(Aqy"
+  match 5 6
+  literal ")"
+  match 5 71
+  literal "SYNOPSIS\n\\fB"
+  match 3 78
+  literal "\\fR ["
+  match 3 11
+  literal "\\-h"
+  match 3 11
+  literal "|"
+  match 5 10
+  match 3 12
+  literal "elp"
+  match 3 15
+  literal "]"
+  match 7 27
+  literal "V"
+  match 11 27
+  literal "version"
+  match 8 30
+  literal "I"
+  match 6 108
+  match 4 15
+  match 5 95
+  literal "DESCRIPTION\n"
+  match 59 166
+  literal "O"
+  match 5 66
+  literal "S"
+  match 3 272
+  literal "P\n"
+  match 9 158
+  literal ", "
+  match 14 159
+  literal "\nPrint "
+  match 4 14
+  match 10 41
+  literal "V"
+  end
+block dynamic
+  litlen 0 0
+  litlen 1 8
+  litlen 2..4 0
+  litlen 5 8
+  litlen 6..8 0
+  litlen 9 8
+  litlen 10..12 0
+  litlen 13..14 8
+  litlen 15..22 0
+  litlen 23 8
+  litlen 24..49 0
+  litlen 50 8
+  litlen 51..56 0
+  litlen 57..58 8
+  litlen 59 0
+  litlen 60..62 8
+  litlen 63..67 0
+  litlen 68 8
+  litlen 69 0
+  litlen 70 8
+  litlen 71..72 0
+  litlen 73..74 8
+  litlen 75 0
+  litlen 76..78 8
+  litlen 79..83 0
+  litlen 84 8
+  litlen 85 0
+  litlen 86 8
+  litlen 87..88 0
+  litlen 89..90 8
+  litlen 91 0
+  litlen 92..94 8
+  litlen 95..99 0
+  litlen 100 8
+  litlen 101 0
+  litlen 102 8
+  litlen 103..104 0
+  litlen 105..106 8
+  litlen 107 0
+  litlen 108..110 8
+  litlen 111..115 0
+  litlen 116 8
+  litlen 117 0
+  litlen 118 8
+  litlen 119..120 0
+  litlen 121..122 8
+  litlen 123 0
+  litlen 124..126 8
+  litlen 127..131 0
+  litlen 132 8
+  litlen 133 0
+  litlen 134 8
+  litlen 135..136 0
+  litlen 137..138 8
+  litlen 139 0
+  litlen 140..142 8
+  litlen 143..147 0
+  litlen 148 8
+  litlen 149 0
+  litlen 150 8
+  litlen 151..152 0
+  litlen 153..154 8
+  litlen 155 0
+  litlen 156..158 8
+  litlen 159..163 0
+  litlen 164 8
+  litlen 165 0
+  litlen 166 8
+  litlen 167..168 0
+  litlen 169..170 8
+  litlen 171 0
+  litlen 172..174 8
+  litlen 175..179 0
+  litlen 180 8
+  litlen 181 0
+  litlen 182 8
+  litlen 183..184 0
+  litlen 185..186 8
+  litlen 187 0
+  litlen 188..190 8
+  litlen 191..195 0
+  litlen 196 8
+  litlen 197 0
+  litlen 198 8
+  litlen 199..200 0
+  litlen 201..202 8
+  litlen 203 0
+  litlen 204..206 8
+  litlen 207..211 0
+  litlen 212 8
+  litlen 213 0
+  litlen 214 8
+  litlen 215..216 0
+  litlen 217..218 8
+  litlen 219 0
+  litlen 220..222 8
+  litlen 223..227 0
+  litlen 228 8
+  litlen 229 0
+  litlen 230 8
+  litlen 231..232 0
+  litlen 233..234 8
+  litlen 235 0
+  litlen 236..238 8
+  litlen 239..243 0
+  litlen 244 8
+  litlen 245 0
+  litlen 246 8
+  litlen 247..248 0
+  litlen 249..250 8
+  litlen 251 0
+  litlen 252..254 8
+  litlen 255 0
+  litlen 256 3
+  litlen 257..258 0
+  litlen 259 3
+  litlen 260 0
+  litlen 261 3
+  litlen 262..263 0
+  litlen 264 3
+  litlen 265..266 4
+  match 12 41
+  match 10 173
+  match 7 44
+  match 7 17
+  match 5 47
+  match 14 190
+  end
+block dynamic
+  literal " [default: y]\n"
+  match 5 133
+  literal "VERS"
+  match 4 200
+  literal "v(uutils core"
+  match 5 10
+  literal ") 0.10.0\n."
+  match 35 467
+  match 3 74
+  literal "EXAMPLES"
+  match 12 275
+  literal "output `y`:\n.PP"
+  match 10 400
+  match 5 14
+  match 18 41
+  literal "a specified value"
+  match 12 55
+  match 6 18
+  match 8 61
+  literal "Accept e"
+  match 3 238
+  literal "ything promp"
+  match 3 79
+  literal " by the `apt\\-get`"
+  match 3 213
+  literal "mmand"
+  match 13 78
+  literal "| sudo "
+  match 8 37
+  literal " install"
+  match 4 71
+  literal "gram"
+  match 28 165
+  literal "new"
+  match 5 483
+  literal "t"
+  match 3 63
+  literal "lways a"
+  match 6 142
+  match 4 119
+  match 7 355
+  literal " opt"
+  match 3 390
+  literal " of"
+  end
+block dynamic
+  bfinal 0
+  btype 2
+  hlit 267
+  hdist 19
+  hclen 16
+  clc 16:0 17:3 18:4 0:2 8:2 7:3 9:0 6:0 10:0 5:0 11:0 4:0 12:0 3:3 13:0 2:4 14:0 1:0 15:0
+  litlen 4 7
+  litlen 6 7
+  litlen 9..10 7
+  litlen 12..14 7
+  litlen 20 7
+  litlen 22 7
+  litlen 25..26 8
+  litlen 28..30 8
+  litlen 36 8
+  litlen 38 8
+  litlen 41..42 8
+  litlen 44..46 8
+  litlen 52 8
+  litlen 54 8
+  zeros 4
+  lens 7 0 7 0 0 7 7 0 7*3
+  zeros 5
+  lens 7 0 7 0 0 8 8 0 8*3
+  zeros 5
+  lens 8 0 8 0 0 8 8 0 8*3
+  zeros 5
+  lens 8 0 8
+  zeros 138
+  zeros 63
+  lens 3 3 0 3 2 3
+  zeros 4
+  lens 3
+  zeros 4
+  lens 2
+  zeros 6
+  lens 3 0 2 3
+  zeros 3
+  lens 2
+  match 3 49
+  match 6 155
+  match 13 127
+  match 5 521
+  match 6 5
+  match 7 106
+  end
+block dynamic final
+  literal "T"
+  match 3 61
+  literal "exampl"
+  match 3 31
+  literal "are"
+  match 4 54
+  literal "vid"
+  match 10 209
+  literal "tldr\\-pag"
+  match 3 32
+  match 3 28
+  literal "ject <https://"
+  match 4 29
+  literal ".sh> under"
+  match 5 48
+  literal "CC BY 4.0 License. Please not"
+  match 3 79
+  literal "hat, as "
+  match 7 506
+  literal "i"
+  match 3 118
+  literal " work"
+  match 3 267
+  match 6 262
+  literal "ess, som"
+  match 11 152
+  literal "might fail.\n"
+  end

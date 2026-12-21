@@ -1,0 +1,85 @@
+irriflate 3
+container gzip
+gzip.mtime 1321009871
+gzip.os 5
+
+block fixed final
+  literal "\x7fELF\x01\x01\x01\x00"
+  match 8 31337
+  literal "\x02\x00\x03\x00"
+  match 5 14
+  literal "\x90\x04\x084"
+  match 3 31337
+  literal "8\x10"
+  match 6 31337
+  literal "4\x00 "
+  match 3 28
+  literal "("
+  match 3 30
+  literal "\x02"
+  match 6 32
+  match 4 31337
+  literal "\x80\x04\x08"
+  match 4 4
+  literal "t"
+  match 3 31337
+  match 4 4
+  literal "\x04"
+  match 4 31337
+  match 3 48
+  match 5 32
+  match 4 56
+  match 3 68
+  match 4 4
+  literal "%"
+  match 3 31337
+  match 4 4
+  literal "\x05"
+  match 8 24
+  match 258 31337 sym 284
+  match 258 31337 sym 284
+  match 258 31337 sym 284
+  match 258 31337 sym 284
+  match 258 31337 sym 284
+  match 258 31337 sym 284
+  match 258 31337 sym 284
+  match 258 31337 sym 284
+  match 258 31337 sym 284
+  match 258 31337 sym 284
+  match 258 31337 sym 284
+  match 258 31337 sym 284
+  match 258 31337 sym 284
+  match 258 31337 sym 284
+  match 258 31337 sym 284
+  match 109 31337
+  literal "\xb8"
+  match 4 4021
+  literal "\xbb"
+  match 4 4018
+  literal "\xb9\x1d"
+  match 3 4011
+  literal "\xba\x08"
+  match 3 31337
+  literal "\xcd\x80\xb8"
+  match 4 17
+  literal "\xcd\x80lulwut?\n\x00.shstrtab\x00.tex"
+  match 4 4076
+  match 40 31337
+  literal "\x0b"
+  match 3 31337
+  match 4 77
+  literal "\x06"
+  match 7 4180
+  match 4 4096
+  match 4 4108
+  match 8 31337
+  match 8 4111
+  match 4 36
+  literal "\x03"
+  match 11 31337
+  literal "%"
+  match 3 25
+  literal "\x11"
+  match 11 31337
+  match 8 4212
+  end

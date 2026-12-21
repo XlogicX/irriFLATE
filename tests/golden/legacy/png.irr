@@ -1,0 +1,11 @@
+irriflate 3
+container png
+png.ihdr.width 3
+png.ihdr.height 1
+png.ihdr.depth 8
+png.ihdr.color 2        # RGB
+zlib.cmf 0x18           # legacy's fixed zlib header; derived would be 0x78
+zlib.flg 0x19
+
+block stored final
+  data hex 00 ff0000 00ff00 0000ff    # filter byte, then red, green, blue

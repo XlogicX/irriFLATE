@@ -1,0 +1,90 @@
+irriflate 3
+container gzip
+
+# b'x86 trick\n' and b'in DEFLATE\n' from the same data bytes, read 4 bits apart:
+# two gzip members, one table
+
+block dynamic final
+  hlit 282
+  hdist 2
+  hclen 19
+  litlen 0 6
+  litlen 1 7
+  litlen 2 13
+  litlen 3 8
+  litlen 4 12
+  litlen 5..9 0
+  litlen 10 0b100111
+  litlen 11..31 0
+  litlen 32 0b00000
+  litlen 33..53 0
+  litlen 54 0b101000
+  litlen 55 0
+  litlen 56 0b101001
+  litlen 57 6
+  litlen 58..64 0
+  litlen 65 0b00001
+  litlen 66..67 0
+  litlen 68 0b00010
+  litlen 69 0b00011
+  litlen 70 0b00100
+  litlen 71..75 5
+  litlen 76 0b101011
+  litlen 77..80 6
+  litlen 81..83 0
+  litlen 84 0b1111011
+  litlen 85 7
+  litlen 86..98 0
+  litlen 99 0b110000
+  litlen 100 6
+  litlen 101..104 0
+  litlen 105 0b01010
+  litlen 106 5
+  litlen 107 0b1111101100011
+  litlen 108 5
+  litlen 109 13
+  litlen 110 0b01101
+  litlen 111..112 5
+  litlen 113 13
+  litlen 114 0b110010
+  litlen 115 13
+  litlen 116 0b10000
+  litlen 117 5
+  litlen 118..119 13
+  litlen 120 0b10010
+  litlen 121..255 13
+  litlen 256 0b110011
+  litlen 257..265 6
+  litlen 266..281 13
+  litlen 282..285 0
+  lens 6 7 13 8 12 0*5 6 0*21 5 0*21 6 0 6 6 0*7 5 0 0 5*8 6*5 0*3 7 7
+  lens 0*13 6 6 0*4 5 5 13 5 13 5*3 13 6 13 5 5 13 13 5 13*135 6*10 13*16
+  lens 1 1
+  literal "x86 trick\n"
+  end
+
+member
+
+block dynamic final
+  hclen 19
+  litlen 0..9,11..31,33..53,55,57..64,66..67,71..75,77..83,85..98,100..104,106,108..109,111..113,115,117..119,121..255,257..285 ?
+  litlen 10 0b100111
+  litlen 32 0b00000
+  litlen '6' 0b101000
+  litlen '8' 0b101001
+  litlen 'A' 0b00001
+  litlen 'D' 0b00010
+  litlen 'E' 0b00011
+  litlen 'F' 0b00100
+  litlen 'L' 0b101011
+  litlen 'T' 0b1111011
+  litlen 'c' 0b110000
+  litlen 'i' 0b01010
+  litlen 'k' 0b1111101100011
+  litlen 'n' 0b01101
+  litlen 'r' 0b110010
+  litlen 't' 0b10000
+  litlen 'x' 0b10010
+  litlen 256 0b110011
+  literal "in DEFLATE\n"
+  end

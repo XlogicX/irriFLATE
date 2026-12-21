@@ -1,0 +1,5 @@
+irriflate 3
+container raw
+
+block stored final
+  data "ABCDE"

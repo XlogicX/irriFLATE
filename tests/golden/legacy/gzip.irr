@@ -1,0 +1,11 @@
+irriflate 3
+container gzip
+gzip.mtime 12345
+gzip.os 5               # Atari!
+
+block fixed final
+  literal "ABC"
+  match 3 3
+  end
+
+trailer.crc 0xca5e9682  # as the legacy recipe typed it: byte-swapped, the real CRC is 0x82965eca

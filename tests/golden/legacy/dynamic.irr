@@ -1,0 +1,17 @@
+irriflate 3
+container raw
+
+# Every header field hand-set, the way legacy irriflate asked for them.
+block dynamic final
+  hlit 257
+  hdist 1
+  hclen 16
+  clc 18:2 0:2 2:1
+  zeros 65
+  lens 2 2 2            # 'A' 'B' 'C'
+  zeros 138
+  zeros 50
+  lens 2                # end-of-block
+  lens 0                # the one distance length: no distance codes
+  literal "ABCABC"
+  end

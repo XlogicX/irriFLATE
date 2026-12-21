@@ -1,0 +1,123 @@
+irriflate 3
+container gzip
+
+block dynamic
+  hlit 286
+  hdist 30
+  hclen 19
+  clc 16:1 17:2 18:3 0:7 8:7 7:7 9:7 6:7 10:7 5:7 11:7 4:7 12:7 3:7 13:7 2:7 14:7 1:7 15:7
+  litlen 0 1
+  litlen 1 2
+  litlen 2 3
+  litlen 3 4
+  litlen 4 5
+  litlen 5 6
+  litlen 6 7
+  litlen 7 8
+  litlen 8 9
+  litlen 9 10
+  litlen 10 11
+  litlen 11 12
+  litlen 12 13
+  litlen 13 14
+  litlen 104 15
+  litlen 256 15
+  dist 0..1 1
+  lens 1 2 3 4 5 6 7 8 9 10 11 12 13 14 0*90 15 0*151 15 0*29 1 1 0*28
+  text "h"
+block dynamic
+  hlit 286
+  hdist 30
+  hclen 19
+  clc 16:1 17:2 18:3 0:7 8:7 7:7 9:7 6:7 10:7 5:7 11:7 4:7 12:7 3:7 13:7 2:7 14:7 1:7 15:7
+  litlen 0 1
+  litlen 1 2
+  litlen 2 3
+  litlen 3 4
+  litlen 4 5
+  litlen 5 6
+  litlen 6 7
+  litlen 7 8
+  litlen 8 9
+  litlen 9 10
+  litlen 10 11
+  litlen 11 12
+  litlen 12 13
+  litlen 13 14
+  litlen 101 15
+  litlen 256 15
+  dist 0..1 1
+  lens 1 2 3 4 5 6 7 8 9 10 11 12 13 14 0*87 15 0*154 15 0*29 1 1 0*28
+  text "e"
+block dynamic
+  hlit 286
+  hdist 30
+  hclen 19
+  clc 16:1 17:2 18:3 0:7 8:7 7:7 9:7 6:7 10:7 5:7 11:7 4:7 12:7 3:7 13:7 2:7 14:7 1:7 15:7
+  litlen 0 1
+  litlen 1 2
+  litlen 2 3
+  litlen 3 4
+  litlen 4 5
+  litlen 5 6
+  litlen 6 7
+  litlen 7 8
+  litlen 8 9
+  litlen 9 10
+  litlen 10 11
+  litlen 11 12
+  litlen 12 13
+  litlen 13 14
+  litlen 108 15
+  litlen 256 15
+  dist 0..1 1
+  lens 1 2 3 4 5 6 7 8 9 10 11 12 13 14 0*94 15 0*147 15 0*29 1 1 0*28
+  text "l"
+block dynamic
+  hlit 286
+  hdist 30
+  hclen 19
+  clc 16:1 17:2 18:3 0:7 8:7 7:7 9:7 6:7 10:7 5:7 11:7 4:7 12:7 3:7 13:7 2:7 14:7 1:7 15:7
+  litlen 0 1
+  litlen 1 2
+  litlen 2 3
+  litlen 3 4
+  litlen 4 5
+  litlen 5 6
+  litlen 6 7
+  litlen 7 8
+  litlen 8 9
+  litlen 9 10
+  litlen 10 11
+  litlen 11 12
+  litlen 12 13
+  litlen 13 14
+  litlen 108 15
+  litlen 256 15
+  dist 0..1 1
+  lens 1 2 3 4 5 6 7 8 9 10 11 12 13 14 0*94 15 0*147 15 0*29 1 1 0*28
+  text "l"
+block dynamic final
+  hlit 286
+  hdist 30
+  hclen 19
+  clc 16:1 17:2 18:3 0:7 8:7 7:7 9:7 6:7 10:7 5:7 11:7 4:7 12:7 3:7 13:7 2:7 14:7 1:7 15:7
+  litlen 0 1
+  litlen 1 2
+  litlen 2 3
+  litlen 3 4
+  litlen 4 5
+  litlen 5 6
+  litlen 6 7
+  litlen 7 8
+  litlen 8 9
+  litlen 9 10
+  litlen 10 11
+  litlen 11 12
+  litlen 12 13
+  litlen 13 14
+  litlen 111 15
+  litlen 256 15
+  dist 0..1 1
+  lens 1 2 3 4 5 6 7 8 9 10 11 12 13 14 0*97 15 0*144 15 0*29 1 1 0*28
+  text "o"

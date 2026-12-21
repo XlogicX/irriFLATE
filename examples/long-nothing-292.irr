@@ -1,0 +1,13 @@
+irriflate 3
+container gzip
+
+block dynamic final
+  hlit 288
+  hdist 32
+  clc 16:1 17:2 18:3 0:7 8:7 7:7 9:7 6:7 10:7 5:7 11:7 4:7 12:7 3:7 13:7 2:7 14:7 1:7 15:7
+  litlen 0..255 ?
+  litlen 256 15
+  litlen 257..285 ?
+  dist 0..29 ?
+  lens 8*232 9*24 15 9*23 10 11 12 13 14 15 0 0 4 4 5*28 0 0
+  end

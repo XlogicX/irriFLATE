@@ -1,0 +1,25 @@
+irriflate 3
+container gzip
+
+block fixed final
+  literal "1: zlib, Perl, Tcl, funzip and Chrome stop after"
+  literal " this line\n"
+  end
+
+member
+block fixed
+  literal "2: pigz and bsdcat stop after this line (gzip, 7"
+  literal "-Zip, zstd, libdeflate: with an error)\n"
+  end
+
+member
+gzip[2].flg 0x20
+block fixed
+  literal "3: busybox stops after this line\n"
+  end
+
+member
+gzip[3].before hex 00*8
+block fixed
+  literal "4: only python's gzip module reads this line\n"
+  end

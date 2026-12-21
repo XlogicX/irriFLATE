@@ -1,0 +1,20 @@
+# Shelley's "Ozymandias" (1818), gzipped. Every field is derived but the name.
+irriflate 3
+container gzip
+gzip.name "ozymandias.txt"
+
+block dynamic final
+  text "OZYMANDIAS\nPercy Bysshe Shelley, 1818\n\nI met a t"
+  text "raveller from an antique land\nWho said: \"Two vas"
+  text "t and trunkless legs of stone\nStand in the deser"
+  text "t. Near them, on the sand,\nHalf sunk, a shattere"
+  text "d visage lies, whose frown,\nAnd wrinkled lip, an"
+  text "d sneer of cold command,\nTell that its sculptor "
+  text "well those passions read\nWhich yet survive, stam"
+  text "ped on these lifeless things,\nThe hand that mock"
+  text "ed them, and the heart that fed:\nAnd on the pede"
+  text "stal these words appear:\n'My name is Ozymandias,"
+  text " king of kings:\nLook on my works, ye Mighty, and"
+  text " despair!'\nNothing beside remains. Round the dec"
+  text "ay\nOf that colossal wreck, boundless and bare\nTh"
+  text "e lone and level sands stretch far away.\"\n"

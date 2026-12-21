@@ -1,0 +1,7 @@
+irriflate 3
+container raw
+
+block fixed final
+  literal "XYZ"
+  match 3 6
+  end

@@ -127,3 +127,35 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# The manual rendered for reading locally (docs/manual/preview.sh)
+docs/manual/preview-html/
+
+# Held back from the release (RELEASE.md): development notes and working files
+/CLAUDE.md
+/RELEASE.md
+/docs/STATUS.md
+/docs/design.md
+/docs/data-model.md
+/docs/syntax-sketch.md
+/docs/manual/TRACKER.md
+/docs/manual/shoot.py
+/docs/manual/preview.sh
+/docs/manual/pangram.py
+
+# Agent settings stay local; the irriflate skill ships
+/.claude/*
+!/.claude/skills/
+
+# Research, trials, the fuzzer and side projects: the examples and test
+# fixtures that ship are copied out of these into examples/ and tests/fixtures/
+/trials/
+/experiments/
+/quine/
+/zipbomb/
+
+# Local files
+/lol.gz
+/test.gz
+/uncompressed.txt
+*.deb

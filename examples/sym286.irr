@@ -1,0 +1,9 @@
+irriflate 3
+container gzip
+
+block fixed
+  text "ok: "
+block fixed final
+  text "hello"
+  match 258 1 sym 286
+  text "!"

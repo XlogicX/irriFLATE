@@ -1,0 +1,13 @@
+irriflate 3
+container gzip
+
+block fixed
+  text "ok: "
+block dynamic final
+  dist 0 0
+  text "hello"
+  code 0b11111
+  text " hello"
+
+trailer.crc 0x4acdde8e
+trailer.isize 21

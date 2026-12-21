@@ -1,0 +1,11 @@
+irriflate 3
+container raw
+
+block fixed
+  bfinal 0
+  text "Authorization: Bearer sk_live_DEADBEEF0000CAFE\x0d\n"
+  end
+
+block stored
+  bfinal 0
+  data ""

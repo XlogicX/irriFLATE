@@ -1,0 +1,18 @@
+irriflate 3
+container raw
+
+# Every byte of the output is printable ASCII.
+block dynamic final
+  hlit 263              # derived would be 259
+  hdist 1
+  hclen 13              # header ends on bit 56: byte aligned
+  clc 16:4 17:4 18:4 0:4 8:3 7:4 9:4 6:4 10:4 5:4 4:4 12:2
+  lens 0*48 4 0 4 0 4 0 4 0 4 0 4      # '0' '2' '4' '6' '8' ':'
+  lens 0*13 4 0 4 0 4 0 4              # 'H' 'J' 'L' 'N'
+  lens 0*9 4                           # 'X'
+  lens 0*127 4 0 4 0 4                 # 216 218 220
+  lens 0*35 4 0 4                      # end-of-block, 258
+  lens 0*4                             # pad out to hlit 263
+  lens 7                               # distance code 0: a lone 7-bit code
+  literal "0HX"
+  end

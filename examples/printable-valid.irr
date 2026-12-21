@@ -1,0 +1,28 @@
+irriflate 3
+container raw
+
+block dynamic final
+  hlit 263
+  hdist 1
+  clc 16:4 17:4 18:4 0:4 8:3 7:4 9:4 6:4 10:4 5:4 4:4 12:2
+  litlen 48 4
+  litlen 50 4
+  litlen 52 4
+  litlen 54 4
+  litlen 56 4
+  litlen 58 4
+  litlen 72 4
+  litlen 74 4
+  litlen 76 4
+  litlen 78 4
+  litlen 88 4
+  litlen 228 4
+  litlen 230 4
+  litlen 232 4
+  litlen 256 4
+  litlen 258 4
+  dist 0..1 0
+  lens 0*48 4 0 4 0 4 0 4 0 4 0 4 0*13 4 0 4 0 4 0 4 0*9 4 0*139 4 0
+  lens 4 0 4 0*23 4 0 4 0*5
+  literal "H4X"
+  end

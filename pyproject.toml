@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "irriflate"
+version = "3.0.0"
+description = "Hand-crafts DEFLATE, zlib, gzip and PNG streams down to the bit, valid or not"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "XlogicX" }]
+keywords = ["deflate", "zlib", "gzip", "png", "huffman", "lz77", "crafting"]
+dependencies = ["textual>=0.79"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-asyncio>=0.23", "mcp>=1.2"]
+# `irriflate mcp`: an MCP server over the same commands, for agents
+mcp = ["mcp>=1.2"]
+
+[project.scripts]
+irriflate = "irriflate.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/XlogicX/irriflate"
+
+[tool.hatch.build.targets.wheel]
+packages = ["irriflate"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_default_fixture_loop_scope = "function"

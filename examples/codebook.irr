@@ -1,0 +1,68 @@
+irriflate 3
+container gzip
+
+# b'Hello, world!\n' and b'Goodbye, moon.\n' from the same data bits: two gzip
+# members that share their data bytes, each with its own table
+
+# member 0: used symbols pinned to the codes found; spare symbols at the lengths the
+# search gave them, so the table is complete and every pin is met
+#
+block dynamic final
+  litlen 0,34 4
+  litlen 254 10
+  litlen 253 12
+  litlen 255 13
+  litlen 11..31,35..43,45..52,257..285 14
+  litlen 247..252 15
+  litlen 10 0b11111110111000
+  litlen 32 0b1011
+  litlen '!' 0b1111111011010
+  litlen 44 0b11110
+  litlen 'H' 0b111110
+  litlen 'd' 0b111111100
+  litlen 'e' 0b1101
+  litlen 'l' 0b100
+  litlen 'o' 0b0
+  litlen 'r' 0b1111110
+  litlen 'w' 0b1110
+  litlen 256 0b11111111011111
+  dist 0..7 3
+  literal "Hello, world!\n"
+  end
+
+member
+
+# member 1: used symbols pinned to the codes found; spare symbols at the lengths the
+# search gave them, so the table is complete and every pin is met
+#
+block dynamic final
+  litlen 102 3
+  litlen 255 5
+  litlen 253 8
+  litlen 33..34,254 10
+  litlen 252 11
+  litlen 251 12
+  litlen 250 13
+  litlen 0,112..120,122..175,257..285 14
+  litlen 244..249 15
+  litlen 10 0b000
+  litlen 32 0b1111110100
+  litlen 44 0b11100
+  litlen '.' 0b1111110111
+  litlen 'G' 0b111110
+  litlen 'b' 0b001
+  litlen 'd' 0b010
+  litlen 'e' 0b011
+  litlen 'm' 0b11111110011111
+  litlen 'n' 0b101
+  litlen 'o' 0b110
+  litlen 'y' 0b11101
+  litlen 256 0b11111111011111
+  dist 0 1
+  dist 1 2
+  dist 2 3
+  dist 3 4
+  dist 4 5
+  dist 5..6 6
+  literal "Goodbye, moon.\n"
+  end

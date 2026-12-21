@@ -1,0 +1,254 @@
+# disassembled by irriflate from trials/7-manpage.gz: gzip, 710 bytes
+# read-back: ok; 1228 bytes out
+irriflate 3
+container gzip
+gzip.id1 0x1f
+gzip.id2 0x8b
+gzip.cm 8
+gzip.flg 0x00
+gzip.mtime 0
+gzip.xfl 2
+gzip.os 3
+
+block dynamic final
+  hlit 272
+  hdist 21
+  hclen 14
+  clc 16:6 17:4 18:6 0:4 8:2 7:3 9:3 6:3 10:0 5:3 11:0 4:4 12:0 3:5 13:0 2:0 14:0 1:0 15:0
+  zeros 10
+  lens 5
+  zeros 21
+  lens 4 9 7
+  zeros 4
+  lens 9 8 8 0 0 8 7 6 7 9 7 7 8 9 0 8 0 0 9 0 8
+  zeros 5
+  lens 8
+  repeat 3
+  lens 7 8 8 7 6 0 0 8 7 7 6 6 0 7 6 6 8 8 9 0 7 9 9 6 9
+  zeros 3
+  lens 5 7 6 6 5 5 6 6 5 0 8 6 6 5 5 6 8 5*3 6 8 6 8 7 8
+  zeros 133
+  lens 9 4 5 5 7 7 8 8 6 8 8
+  zeros 3
+  lens 9 9
+  zeros 6
+  lens 6 5*3 3 4 3 4 3 4*3 3 4 6
+  literal ".\\\" DO NOT MODIFY THIS FILE!  It was generated b"
+  literal "y help2man 1.49.3.\n.TH GZIP \"1\" \"March 2026"
+  match 3 13
+  literal "gzip compression program v1.23"
+  match 3 33
+  literal "User Com"
+  match 3 80
+  literal "ds\"\n.SH NAME\n"
+  match 5 57
+  literal "\\-"
+  match 4 27
+  match 5 60
+  literal " the specifi"
+  match 3 135
+  match 4 159
+  literal "s"
+  match 5 46
+  literal "SYNOPSIS\n.B libdefl"
+  match 3 169
+  literal "-"
+  match 4 64
+  literal "\n[\\fI\\,-LEVEL\\/\\fR] "
+  match 7 19
+  literal "cdfhkqtV"
+  match 14 22
+  literal "S SUF"
+  match 7 19
+  match 5 18
+  match 4 103
+  match 5 16
+  literal "..."
+  match 5 110
+  literal "DESCRIPTION\n"
+  match 9 155
+  literal "or dec"
+  match 27 169
+  match 6 60
+  literal "O"
+  match 5 55
+  match 3 169
+  literal "TP\n\\fB\\-1"
+  match 3 89
+  literal "\nfastest (worst)"
+  match 12 301
+  match 10 42
+  literal "6"
+  match 4 42
+  literal "medium"
+  match 13 334
+  literal "("
+  match 3 239
+  literal "ault)"
+  match 11 85
+  literal "2"
+  match 4 44
+  literal "slow"
+  match 5 86
+  literal "be"
+  match 25 85
+  literal "c"
+  match 4 41
+  literal "write to st"
+  match 3 386
+  literal "ard output"
+  match 10 39
+  literal "d"
+  match 4 39
+  match 10 224
+  match 10 25
+  literal "f"
+  match 4 25
+  literal "over"
+  match 6 68
+  literal "existing"
+  match 7 65
+  literal " files;"
+  match 4 163
+  literal ")"
+  match 9 284
+  literal "h"
+  match 3 97
+  literal "\\-link"
+  match 3 283
+  match 6 33
+  literal "\nal"
+  match 3 172
+  literal " read"
+  match 3 61
+  literal "/"
+  match 4 76
+  match 4 69
+  match 8 51
+  match 3 40
+  literal "data from/"
+  match 3 167
+  literal "terminal;\nwith gun"
+  match 5 553
+  match 8 208
+  literal ", pa"
+  match 5 388
+  literal "rough non\\"
+  match 5 523
+  literal "p"
+  match 7 72
+  match 10 190
+  literal "h"
+  match 4 190
+  literal "print"
+  match 3 46
+  literal "is"
+  match 5 726
+  match 10 30
+  literal "k"
+  match 5 245
+  literal "on't"
+  match 3 475
+  literal "le"
+  match 3 223
+  literal "in"
+  match 9 213
+  match 10 39
+  literal "q"
+  match 5 364
+  literal "up"
+  match 6 222
+  literal "warn"
+  match 3 188
+  match 11 32
+  literal "S"
+  match 3 32
+  match 4 596
+  literal "\nus"
+  match 3 533
+  literal "uffix"
+  match 4 15
+  match 3 77
+  match 3 501
+  literal "a"
+  match 3 364
+  literal "f .gz"
+  match 10 48
+  literal "t"
+  match 4 80
+  match 5 527
+  match 4 105
+  match 3 39
+  literal "teg"
+  match 3 273
+  literal "y"
+  match 10 34
+  literal "V"
+  match 5 114
+  literal "h"
+  match 3 306
+  match 3 377
+  match 5 516
+  match 3 439
+  literal " legal"
+  match 3 47
+  literal "format"
+  match 5 486
+  match 3 625
+  literal "COPYRIGHT"
+  match 3 683
+  literal "pyright"
+  match 3 920
+  literal "16 Eric Bigg"
+  match 3 67
+  literal "\n.PP\nT"
+  match 4 258
+  match 8 923
+  match 3 11
+  literal "fre"
+  match 3 176
+  literal "oft"
+  match 3 211
+  literal "e whi"
+  match 3 978
+  literal "may be mod"
+  match 6 730
+  match 3 120
+  literal "/"
+  match 3 762
+  literal "r"
+  match 3 662
+  literal "stribu"
+  match 3 1055
+  literal "\nund"
+  match 3 976
+  match 4 771
+  match 4 425
+  literal "s"
+  match 4 225
+  match 4 13
+  literal "MIT"
+  match 3 925
+  literal "cense.  The"
+  match 3 86
+  match 3 103
+  literal "NO WARRANTY,"
+  match 4 644
+  match 4 43
+  literal "extent\np"
+  match 4 488
+  literal "t"
+  match 7 1138
+  literal "law"
+  match 3 55
+  literal "S"
+  match 3 148
+  match 4 34
+  match 4 215
+  literal "ING"
+  match 6 291
+  literal "f"
+  match 5 893
+  literal "tail"
+  match 3 870
+  end

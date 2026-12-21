@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "irriflate": {
+      "command": ".venv/bin/irriflate",
+      "args": ["mcp"]
+    }
+  }
+}

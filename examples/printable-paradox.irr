@@ -1,0 +1,37 @@
+irriflate 3
+container raw
+
+block dynamic final
+  hlit 263
+  hdist 1
+  clc 16:4 17:4 18:4 0:4 8:3 7:4 9:4 6:4 10:4 5:4 4:4 12:2
+  litlen 28 4
+  litlen 30 4
+  litlen 32 4
+  litlen 34 4
+  litlen 48 4
+  litlen 50 4
+  litlen 52 4
+  litlen 54 0
+  litlen 56 0
+  litlen 58 0
+  litlen 68 4
+  litlen 72 4
+  litlen 74 0
+  litlen 76 0
+  litlen 78 0
+  litlen 80 4
+  litlen 82 4
+  litlen 88 4
+  litlen 90 4
+  litlen 92 4
+  litlen 228 0
+  litlen 230 0
+  litlen 232 0
+  litlen 256 4
+  litlen 258 4
+  dist 0..1 0
+  lens 0*28 4 0 4 0 4 0 4 0*13 4 0 4 0 4 0*15 4 0*3 4 0*7 4 0 4 0*5 4
+  lens 0 4 0 4 0*163 4 0 4 0*5
+  literal "H4X0R P4R4D0X"
+  end

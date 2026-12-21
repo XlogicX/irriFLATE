@@ -1,0 +1,15 @@
+irriflate 3
+container gzip
+gzip.name "hello.txt"
+file.dictionary "hello"
+constrain deflate printable
+
+block stored
+  data "abc"
+block dynamic
+  hlit 270
+  text "hello hello hello world"
+block fixed final
+  literal "xyz"
+  match 3 300
+  end

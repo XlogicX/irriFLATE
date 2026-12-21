@@ -1,0 +1,16 @@
+irriflate 3
+container raw
+
+# Every length sent as its own op, with a code-length code that gives its
+# shortest codes to lengths 8 and 9, which nothing uses.
+block dynamic final
+  hlit 286              # derived would be 257
+  hdist 30              # derived would be 4
+  hclen 19              # derived would be 16
+  clc 0:7 8:1 7:7 9:2 6:3 10:4 5:7 11:7 4:7 12:7 3:7 2:7
+  lens 0*32 7*127       # ' '..158 all 7 bits
+  lens 0*97 7           # end-of-block
+  lens 0*29             # 257..285
+  lens 2*4 0*26         # distance codes 0-3, then 26 unused
+  literal "Hi"
+  end

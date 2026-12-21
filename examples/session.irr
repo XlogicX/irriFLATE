@@ -1,0 +1,18 @@
+irriflate 3
+container session
+
+# Three WebSocket messages in one session: the window is kept from message to
+# message (context takeover), so a later message can copy from an earlier one.
+# Each `message` is one block plus a derived sync flush; the last block is
+# final, so the file is a complete stream every decoder reads (12 of 12):
+#   irriflate check  examples/session.irr
+#   irriflate matrix examples/session.irr
+#   irriflate build  examples/session.irr -o session.raw
+#
+
+message
+  text "{\"method\":\"subscribe\",\"channel\":\"BTC-USD\"}"
+message
+  text "{\"method\":\"subscribe\",\"channel\":\"ETH-USD\"}"
+message
+  text "{\"method\":\"subscribe\",\"channel\":\"BTC-USD\"}"

@@ -1,0 +1,13 @@
+irriflate 3
+container raw
+
+block fixed
+  bfinal 0
+  match 48 48
+  end
+
+block stored
+  bfinal 0
+  data ""
+
+file.dictionary "Authorization: Bearer sk_live_DEADBEEF0000CAFE\x0d\n"
